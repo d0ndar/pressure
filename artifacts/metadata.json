@@ -1,0 +1,35 @@
+{
+  "feat_cols": [
+    "hour",
+    "dow",
+    "month",
+    "is_weekend",
+    "station",
+    "input_pressure_lag1",
+    "input_pressure_lag2",
+    "input_pressure_lag3",
+    "input_pressure_lag24",
+    "input_pressure_roll3",
+    "input_pressure_roll6",
+    "input_pressure_roll12",
+    "output_pressure_lag1",
+    "output_pressure_lag2",
+    "output_pressure_lag3",
+    "output_pressure_lag24",
+    "output_pressure_roll3",
+    "output_pressure_roll6",
+    "output_pressure_roll12",
+    "Tnv"
+  ],
+  "cats": [
+    "2010",
+    "6010",
+    "7010",
+    "9010"
+  ],
+  "targets": [
+    "input_pressure",
+    "output_pressure"
+  ],
+  "horizon": 24
+}
